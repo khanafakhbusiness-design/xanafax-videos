@@ -1,0 +1,18 @@
+# Crédits sons (Openverse, licence CC0)
+
+## Vidéo 2026-12-03
+- Ghanaian Marimba Bb-mf — Sassaby — https://freesound.org/people/Sassaby/sounds/528064 (id 8269089b-750f-4005-94d6-04f0c711ca3a, CC0)
+- Ghanaian Marimba G1-mp — Sassaby — https://freesound.org/people/Sassaby/sounds/528065 (id 83ab1276-52ea-42eb-a96c-0e266c0fb515, CC0)
+- Coins Being Dropped-Assorted — TheWoodlandNomad — https://freesound.org/people/TheWoodlandNomad/sounds/363090 (id 6b689584-cecf-46b3-b65d-818be8e405aa, CC0)
+- Djembe Hit 5 Center.wav — carlmartin — https://freesound.org/people/carlmartin/sounds/158962 (id 8cd32c8b-a198-4d83-919b-c25ce0328ac7, CC0)
+- Djembe Hit 2 Center.wav — carlmartin — https://freesound.org/people/carlmartin/sounds/158959 (id 222aa6e0-90ce-4ce3-9a6a-a275d89dce2a, CC0)
+- Djembe Hit 6 Rim.wav — carlmartin — https://freesound.org/people/carlmartin/sounds/158968 (id 069d61e6-f56f-4bfa-9ba0-0d291dbd7212, CC0)
+- mini djembe hit.wav — kaiseraudio — https://freesound.org/people/kaiseraudio/sounds/387051 (id a30b1f5a-19d5-443f-9089-be2c57355a4d, CC0)
+- Kalimba E5.wav — nemaavla — https://freesound.org/people/nemaavla/sounds/441137 (id 1535ed15-d92a-4654-aac3-8fd69289d0e1, CC0)
+- Kalimba C3 — dvdfu — https://freesound.org/people/dvdfu/sounds/536549 (id 3c05b7e2-61af-4309-bc86-c5b4e2332ea5, CC0)
+- Kalimba C2 — dvdfu — https://freesound.org/people/dvdfu/sounds/536550 (id fdb64d8e-208a-44e9-8aaa-d3c21ecdba32, CC0)
+- Notification — Fupicat — https://freesound.org/people/Fupicat/sounds/538149 (id 4053fc1f-57d4-4aa0-a84f-32d67b559ac9, CC0)
+- Cash register — MaoDin204 — https://freesound.org/people/MaoDin204/sounds/721774 (id deafdf72-1f73-4d0a-a849-356212e09e83, CC0)
+- Maraca Rolling — juancamiloorjuela — https://freesound.org/people/juancamiloorjuela/sounds/204658 (id a9398b9c-9780-42b8-8f05-dd35d8538091, CC0)
+- Maraca Pattern — juancamiloorjuela — https://freesound.org/people/juancamiloorjuela/sounds/204653 (id 6f34d135-1ed5-4429-8947-879b283a117b, CC0)
+- Clock Tick (Tik Tak) — KaosMakinesi — https://freesound.org/people/KaosMakinesi/sounds/403001 (id 815ccec4-47ad-432a-bde7-791709e2e5de, CC0)

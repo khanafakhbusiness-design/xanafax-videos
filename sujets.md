@@ -8,3 +8,4 @@
 | 2026-11-22 | PLAN D'ACTION : lancer un business de jus (bissap, bouye) avec 50 000 F | Rokhaya, Pape | videos/2026-11-22-business-jus-bissap-50000f.mp4 |
 | 2026-11-23 | MAGIE DES RÉSEAUX : 40 pots de thiouraye invendus, tout vendu en 5 jours grâce à une vidéo TikTok | Mariama, Ousseynou, Astou | videos/2026-11-23-thiouraye-video-tiktok-40-pots.mp4 |
 | 2026-11-24 | ARGENT : 150 000 F de salaire, compte vide le 20 : les petites dépenses de 1 000 F par jour | Ndèye, Cheikh | videos/2026-11-24-petites-depenses-salaire-150000f.mp4 |
+| 2026-12-03 | 10 000 F par mois pendant 10 ans : sous le matelas 1 200 000 F, placés à 8 %/an ≈ 1 830 000 F | Moussa, Fatou | videos/2026-12-03-10000f-par-mois-10-ans-matelas-ou-placement.mp4 |
