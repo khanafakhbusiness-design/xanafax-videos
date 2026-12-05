@@ -39,3 +39,18 @@
 - Egg Shaker - 1 Throw — Connersaw64 — https://freesound.org/people/Connersaw64/sounds/199823 (id b1ca8cc4-20b6-44a7-8553-0fb843927046, CC0)
 - Egg Shaker 10.wav — totalcult — https://freesound.org/people/totalcult/sounds/388693 (id e9eb8c15-9066-43a8-b125-c706fbd9634f, CC0)
 - Clock Ticking — BenjaminNelan — https://freesound.org/people/BenjaminNelan/sounds/321084 (id 7a1bb8c4-4bb1-4edf-8abc-9b59920850ad, CC0)
+
+## 2026-12-05 – L'inflation, le voleur silencieux
+- Coins Shuffle — adgawrhbshbffsfgvsrf — https://freesound.org/people/adgawrhbshbffsfgvsrf/sounds/492017 (id 1d330255-5d01-430a-99d1-6b1bdc021f89, CC0)
+- coin drop on concrete — PetervH — https://freesound.org/people/PetervH/sounds/324760 (id 93cb42c3-9ac0-4fc6-a9ea-c1c84816d928, CC0)
+- African Djembe Drum - 1.wav — SpaceJoe — https://freesound.org/people/SpaceJoe/sounds/505396 (id 04abdade-802f-4105-b236-f709901bd459, CC0)
+- Djembe Loop 11 - 120 BPM.wav — Ancient.Sounds — https://freesound.org/people/Ancient.Sounds/sounds/485401 (id 3e7375a0-e66b-4e4a-97ff-3a3005123e53, CC0)
+- Kalimba C1 — dvdfu — https://freesound.org/people/dvdfu/sounds/536551 (id b2bf7881-5070-4771-8fa8-5b436b100826, CC0)
+- Kalimba B3.wav — nemaavla — https://freesound.org/people/nemaavla/sounds/441134 (id c4c93a61-5566-4aec-89be-58290f23741c, CC0)
+- Kalimba G3.wav — nemaavla — https://freesound.org/people/nemaavla/sounds/441142 (id b654759e-059a-43d0-a764-ba3fb665126e, CC0)
+- Marimba note struck — LloydEvans09 — https://freesound.org/people/LloydEvans09/sounds/185833 (id e5d7e646-18e7-440e-a7e9-d0a1ecbf17ee, CC0)
+- Notification Sound — yfjesse — https://freesound.org/people/yfjesse/sounds/235911 (id 63ef9260-41de-44ee-822a-fe6e91af2fd5, CC0)
+- Cash Register — Plonkapple — https://freesound.org/people/Plonkapple/sounds/550451 (id 3615146f-d060-4163-bae6-ff8059b487f9, CC0)
+- Shaker Riff.wav — HUMANOISEMAKER — https://freesound.org/people/HUMANOISEMAKER/sounds/148935 (id 98c3adb3-2f52-4a88-a69e-0d99830879a9, CC0)
+- 150Bpm DIY Shaker — Hard3eat — https://freesound.org/people/Hard3eat/sounds/361227 (id 95bd9fea-5679-4985-a43c-f5244ce8aee7, CC0)
+- clock tick tock — rustica — https://freesound.org/people/rustica/sounds/199066 (id 591bee71-63e1-4ce4-88e7-4d86c1e2ffb3, CC0)
