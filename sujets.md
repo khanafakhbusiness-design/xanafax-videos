@@ -11,3 +11,4 @@
 | 2026-12-03 | 10 000 F par mois pendant 10 ans : sous le matelas 1 200 000 F, placés à 8 %/an ≈ 1 830 000 F | Moussa, Fatou | videos/2026-12-03-10000f-par-mois-10-ans-matelas-ou-placement.mp4 |
 | 2026-12-04 | La règle 50/30/20 sur un salaire de 200 000 F : 100 000 besoins / 60 000 envies / 40 000 épargne | Ibrahima, Aïssatou (frère, sœur) | videos/2026-12-04-regle-50-30-20-salaire-200000f.mp4 |
 | 2026-12-05 | L'inflation, le voleur silencieux : 100 000 F aujourd'hui ≈ 74 000 F de pouvoir d'achat dans 10 ans (3 %/an) | Alioune, Sokhna (père, fille) | videos/2026-12-05-inflation-voleur-silencieux-100000f.mp4 |
+| 2026-12-06 | La règle de 72 : à 8 %/an ton argent double en 9 ans (500 000 F → 1 000 000 F → 2 000 000 F) | Oumar (enseignant, Saint-Louis) | videos/2026-12-06-regle-de-72-argent-double-9-ans.mp4 |
