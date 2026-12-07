@@ -66,3 +66,17 @@
 - Real Coin Drop — Rocotilos — https://freesound.org/people/Rocotilos/sounds/343462 (id 5ae65b94-d34b-42e0-9cbc-bec2ea5b60ef, CC0)
 - Coins — Mateusz_Chenc — https://freesound.org/people/Mateusz_Chenc/sounds/512216 (id 48a3cf26-f793-464a-a91a-905bc1cf9d08, CC0)
 - coin fall 1.wav — FenrirFangs — https://freesound.org/people/FenrirFangs/sounds/213987 (id b024b6d2-8ea6-4496-bb56-60f4e322ee73, CC0)
+
+## Vidéo 2026-12-07
+- Djembe-FX-t01 — Michael-DB — https://freesound.org/people/Michael-DB/sounds/338319 (id 50fedbf9-1d2f-498d-bef9-0d14cd28cec1, CC0)
+- small-djembe-various-sounds.wav — trubalesk — https://freesound.org/people/trubalesk/sounds/651232 (id b6cefed6-6707-4f9b-969c-630b24bb6a84, CC0)
+- Kalimba — JarredGibb — https://freesound.org/people/JarredGibb/sounds/263885 (id e6a3f00e-0553-4593-b9ad-9cebb1ec76b8, CC0)
+- kalimba for kids — iluppai — https://freesound.org/people/iluppai/sounds/148846 (id 6b3a4b34-4e29-4ae5-9491-94843a908f3a, CC0)
+- Kalimba - thumb piano — gusgus26 — https://freesound.org/people/gusgus26/sounds/415104 (id c1564156-015e-42fd-88a5-3fb2ca26ef5e, CC0)
+- Small Maraca — JarredGibb — https://freesound.org/people/JarredGibb/sounds/263890 (id 8f9c8468-ca3c-402b-91dc-14bc29dc9f86, CC0)
+- Coins — brunoboselli — https://freesound.org/people/brunoboselli/sounds/341513 (id a97889ab-984f-42f4-9b7c-79ab698e2966, CC0)
+- Drop Coin into Glass — thedapperdan — https://freesound.org/people/thedapperdan/sounds/199922 (id 84a19cf5-1a3c-4058-b756-6dd71b8a8ee5, CC0)
+- cash drawer and receipt.wav — kalisemorrison — https://freesound.org/people/kalisemorrison/sounds/202531 (id 2acd4add-9be4-4fb1-b755-2e69ef20a9a5, CC0)
+- Old clock tick-tock — Duasun — https://freesound.org/people/Duasun/sounds/323626 (id ba74031e-ef37-40a4-82e9-598c4ddc0f37, CC0)
+- Phone Notification — PearceWilsonKing — https://freesound.org/people/PearceWilsonKing/sounds/413691 (id 8688d011-9b4f-4ae4-b9d0-b9e4fd5b2cad, CC0)
+- alarm clock short.wav — ZyryTSounds — https://freesound.org/people/ZyryTSounds/sounds/219244 (id 2eb8d7b2-57eb-4f0f-a87f-408b43734b21, CC0)

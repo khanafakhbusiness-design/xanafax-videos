@@ -12,3 +12,4 @@
 | 2026-12-04 | La règle 50/30/20 sur un salaire de 200 000 F : 100 000 besoins / 60 000 envies / 40 000 épargne | Ibrahima, Aïssatou (frère, sœur) | videos/2026-12-04-regle-50-30-20-salaire-200000f.mp4 |
 | 2026-12-05 | L'inflation, le voleur silencieux : 100 000 F aujourd'hui ≈ 74 000 F de pouvoir d'achat dans 10 ans (3 %/an) | Alioune, Sokhna (père, fille) | videos/2026-12-05-inflation-voleur-silencieux-100000f.mp4 |
 | 2026-12-06 | La règle de 72 : à 8 %/an ton argent double en 9 ans (500 000 F → 1 000 000 F → 2 000 000 F) | Oumar (enseignant, Saint-Louis) | videos/2026-12-06-regle-de-72-argent-double-9-ans.mp4 |
+| 2026-12-07 | Le fonds d'urgence : 3 à 6 mois de dépenses avant d'investir (dépenses 150 000 F → 450 000 à 900 000 F) | Babacar (31 ans, employé, Thiès) | videos/2026-12-07-fonds-urgence-3-a-6-mois-450000f.mp4 |
