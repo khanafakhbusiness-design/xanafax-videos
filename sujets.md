@@ -14,3 +14,4 @@
 | 2026-12-06 | La règle de 72 : à 8 %/an ton argent double en 9 ans (500 000 F → 1 000 000 F → 2 000 000 F) | Oumar (enseignant, Saint-Louis) | videos/2026-12-06-regle-de-72-argent-double-9-ans.mp4 |
 | 2026-12-07 | Le fonds d'urgence : 3 à 6 mois de dépenses avant d'investir (dépenses 150 000 F → 450 000 à 900 000 F) | Babacar (31 ans, employé, Thiès) | videos/2026-12-07-fonds-urgence-3-a-6-mois-450000f.mp4 |
 | 2026-12-08 | Combien pour être libre financièrement ? Règle des 25 fois les dépenses annuelles (300 000 F/mois → 3 600 000 F/an → 90 000 000 F) | Seydou (34 ans, comptable, Dakar) | videos/2026-12-08-liberte-financiere-regle-25-fois-90-millions.mp4 |
+| 2026-12-09 | Tontine, banque, BRVM, immobilier : les différences expliquées simplement (200 000 F) | Aminata (29 ans, couturière, Kaolack) | videos/2026-12-09-tontine-banque-brvm-immobilier-differences.mp4 |
