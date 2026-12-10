@@ -15,3 +15,4 @@
 | 2026-12-07 | Le fonds d'urgence : 3 à 6 mois de dépenses avant d'investir (dépenses 150 000 F → 450 000 à 900 000 F) | Babacar (31 ans, employé, Thiès) | videos/2026-12-07-fonds-urgence-3-a-6-mois-450000f.mp4 |
 | 2026-12-08 | Combien pour être libre financièrement ? Règle des 25 fois les dépenses annuelles (300 000 F/mois → 3 600 000 F/an → 90 000 000 F) | Seydou (34 ans, comptable, Dakar) | videos/2026-12-08-liberte-financiere-regle-25-fois-90-millions.mp4 |
 | 2026-12-09 | Tontine, banque, BRVM, immobilier : les différences expliquées simplement (200 000 F) | Aminata (29 ans, couturière, Kaolack) | videos/2026-12-09-tontine-banque-brvm-immobilier-differences.mp4 |
+| 2026-12-10 | Revenu actif vs revenu passif : 200 000 F de coiffure, 50 000 F/mois de loyer → 600 000 F/an ≈ 6 000 000 F en 10 ans | Pape (coiffeur, Rufisque), Mame (40 ans, marchande) | videos/2026-12-10-revenu-actif-vs-passif-chambre-louee-50000f.mp4 |

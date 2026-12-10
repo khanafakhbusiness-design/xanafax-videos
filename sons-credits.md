@@ -116,3 +116,6 @@
 - vault — lezaarth — https://freesound.org/people/lezaarth/sounds/445100 (id b86be7f2-2f05-42a1-b64a-d51610acff16, CC0)
 - money counter.wav — 21100354 — https://freesound.org/people/21100354/sounds/595041 (id 821b0b8e-7ab1-4f88-8229-dedb9a363e5c, CC0)
 - Kalimba african — iluppai — https://freesound.org/people/iluppai/sounds/100474 (id 76f8312e-eff0-41ef-bdd0-8872e38db885, CC0)
+
+## Vidéo 2026-12-10
+- Aucun effet sonore : l'API Openverse a répondu 403 (défi Cloudflare) aux requêtes automatiques ; vidéo publiée avec la voix seule.
