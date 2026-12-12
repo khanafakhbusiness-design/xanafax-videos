@@ -119,3 +119,11 @@
 
 ## Vidéo 2026-12-10
 - Aucun effet sonore : l'API Openverse a répondu 403 (défi Cloudflare) aux requêtes automatiques ; vidéo publiée avec la voix seule.
+
+## Vidéo 2026-12-12
+- djembe grooves_kono_120bpm.wav — mikesh — https://freesound.org/people/mikesh/sounds/427468 (id 80a6ed6f-de05-4745-8b2b-3464f798cfd9, CC0)
+- Kalimba G5.wav — nemaavla — https://freesound.org/people/nemaavla/sounds/441143 (id f6e67d3d-a43c-48b5-a8a5-f0ffb7b72c77, CC0)
+- Kalimba A3.wav — nemaavla — https://freesound.org/people/nemaavla/sounds/441136 (id dac54214-ab36-4b20-8bb6-c42cfe44d5c6, CC0)
+- PERCUSSION Recorded Shaker 123 bpm — DymaiSound — https://freesound.org/people/DymaiSound/sounds/452692 (id 8b20a0d6-8813-4cd2-9600-146d66ae6c20, CC0)
+- Coin flip.m4a — eZZin — https://freesound.org/people/eZZin/sounds/545857 (id cd557821-ace4-4b24-95f4-7668c24cec54, CC0)
+- Cash Register Print'n'Rip B2 — unfa — https://freesound.org/people/unfa/sounds/163593 (id 018a96ea-31b5-4859-8d83-7fcf9d3a7a46, CC0)
