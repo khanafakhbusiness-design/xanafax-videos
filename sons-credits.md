@@ -127,3 +127,6 @@
 - PERCUSSION Recorded Shaker 123 bpm — DymaiSound — https://freesound.org/people/DymaiSound/sounds/452692 (id 8b20a0d6-8813-4cd2-9600-146d66ae6c20, CC0)
 - Coin flip.m4a — eZZin — https://freesound.org/people/eZZin/sounds/545857 (id cd557821-ace4-4b24-95f4-7668c24cec54, CC0)
 - Cash Register Print'n'Rip B2 — unfa — https://freesound.org/people/unfa/sounds/163593 (id 018a96ea-31b5-4859-8d83-7fcf9d3a7a46, CC0)
+
+## Vidéo 2026-12-15
+Sons (feutre, page, caisse, tambour, bulle) synthétisés par code (moteur/fable.py) : aucun son externe, aucun crédit requis.

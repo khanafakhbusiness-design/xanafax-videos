@@ -1,0 +1,23 @@
+{
+"titre":"LE CRÉDIT","parenthese":"(ça arrange quelqu'un)",
+"miniature":{"accroche":"1000 € → 1112 €","halo":[229,57,53]},
+"phrases":[
+{"texte":"Le crédit.","dessins":[{"d":"bank","cx":540,"cy":760,"sc":1.0,"col":"bleu"}]},
+{"texte":"Ça arrange quelqu'un.","dessins":[{"d":"bank","cx":540,"cy":760,"sc":1.0,"col":"bleu","face":true,"son":"tambour"}]},
+{"texte":"Mais pas toi.","dessins":[{"d":"person","cx":380,"cy":1090,"sc":0.95,"skin":"light","shirt":"rouge","mood":"sad"},{"d":"cross","cx":760,"cy":1230,"sc":1.2,"mot":2}]},
+{"texte":"Max veut un téléphone à 1000 euros.","nouvelle_page":true,"dessins":[{"d":"person","cx":300,"cy":760,"sc":1.1,"skin":"light","shirt":"rouge","mood":"happy","mot":0},{"d":"phone","cx":760,"cy":800,"sc":1.2,"txt":"1 000 €","mot":"téléphone"}]},
+{"texte":"Il n'a pas l'argent.","dessins":[{"d":"bigtext","t":"0 €","cx":300,"cy":1330,"sz":150,"c":"rouge","mot":"pas"}]},
+{"texte":"Le vendeur sourit : crédit, 20 pour cent par an, sur 12 mois.","dessins":[{"d":"bubble","cx":700,"cy":1330,"w":500,"h":190,"lines":["CRÉDIT 20 %","par an"],"c":["rouge","noir"],"son":"bulle","mot":"crédit"},{"d":"underline","x0":520,"x1":880,"y":1420,"mot":"sur"}]},
+{"texte":"Max paie environ 93 euros par mois.","nouvelle_page":true,"dessins":[{"d":"calendar","cx":540,"cy":720,"sc":1.25,"txt":"93 €","mot":"paie"},{"d":"bigtext","t":"≈ 93 € / mois","cx":540,"cy":1150,"sz":86,"c":"bleu","mot":"93"}]},
+{"texte":"Ça paraît petit.","dessins":[{"d":"coin","cx":300,"cy":1340,"sc":0.9,"txt":"93","mot":"petit"},{"d":"coin","cx":440,"cy":1340,"sc":0.5,"txt":"93","mot":"petit"}]},
+{"texte":"Mais au bout d'un an, il a payé environ 1112 euros.","nouvelle_page":true,"dessins":[{"d":"person","cx":300,"cy":740,"sc":0.85,"skin":"light","shirt":"rouge","mood":"sad","mot":"Mais"},{"d":"bigtext","t":"≈ 1 112 €","cx":700,"cy":760,"sz":120,"c":"rouge","son":"tambour","mot":"1112"},{"d":"bigtext","t":"12 × 93 €","cx":700,"cy":895,"sz":60,"c":"bleu","mot":"an"}]},
+{"texte":"Environ 112 euros de plus. Pour le prêteur.","dessins":[{"d":"bigtext","t":"+ 112 €","cx":700,"cy":1000,"sz":140,"c":"rouge","son":"caisse","mot":0},{"d":"underline","x0":480,"x1":920,"y":1100,"mot":"plus"},{"d":"bank","cx":600,"cy":1280,"sc":0.55,"col":"bleu","face":true,"mot":"prêteur"},{"d":"bigtext","t":"Exemple pédagogique","cx":540,"cy":1470,"sz":44,"c":"bleu","mot":"prêteur"}]},
+{"texte":"Léa veut le même téléphone.","nouvelle_page":true,"dessins":[{"d":"person","cx":300,"cy":760,"sc":1.1,"skin":"dark","shirt":"vert","mood":"happy","mot":0},{"d":"phone","cx":760,"cy":800,"sc":1.1,"txt":"1 000 €","mot":"même"}]},
+{"texte":"Elle met 85 euros de côté chaque mois.","dessins":[{"d":"piggy","cx":330,"cy":1250,"sc":0.9,"mot":"met"},{"d":"bigtext","t":"85 € / mois","cx":770,"cy":1220,"sz":84,"c":"vert","mot":"85"}]},
+{"texte":"Au bout de 12 mois, elle paie cash. Zéro intérêt.","nouvelle_page":true,"dessins":[{"d":"calendar","cx":540,"cy":700,"sc":1.1,"txt":"85 €","mot":"12"},{"d":"check","cx":330,"cy":1160,"sc":1.3,"mot":"paie"},{"d":"bigtext","t":"0 € d'intérêt","cx":680,"cy":1160,"sz":84,"c":"vert","son":"caisse","mot":"Zéro"}]},
+{"texte":"La règle : un crédit pour consommer te coûte de l'argent.","nouvelle_page":true,"dessins":[{"d":"bigtext","t":"LA RÈGLE","cx":540,"cy":520,"sz":96,"c":"noir","mot":"règle"},{"d":"phone","cx":300,"cy":820,"sc":1.0,"txt":"","mot":"consommer"},{"d":"cross","cx":300,"cy":820,"sc":1.6,"mot":"coûte"},{"d":"bigtext","t":"CONSOMMER","cx":300,"cy":1130,"sz":58,"c":"rouge","mot":"consommer"}]},
+{"texte":"Un crédit pour un outil qui rapporte, ça peut valoir le coup.","dessins":[{"d":"laptop","cx":760,"cy":830,"sc":0.9,"mot":"outil"},{"d":"bigtext","t":"OUTIL","cx":760,"cy":1130,"sz":58,"c":"vert","mot":"rapporte"},{"d":"underline","x0":640,"x1":880,"y":1180,"c":"vert","mot":"peut"},{"d":"check","cx":760,"cy":1280,"sc":0.9,"mot":"valoir"}]},
+{"texte":"Exemple pédagogique, pas un conseil personnalisé.","dessins":[{"d":"bigtext","t":"Exemple pédagogique","cx":540,"cy":1400,"sz":56,"c":"bleu","mot":0},{"d":"bigtext","t":"pas un conseil personnalisé","cx":540,"cy":1470,"sz":44,"c":"bleu","mot":"pas"}]},
+{"texte":"Et toi, tu es Max ou Léa ?","nouvelle_page":true,"dessins":[{"d":"person","cx":280,"cy":760,"sc":1.1,"skin":"light","shirt":"rouge","mood":"happy","mot":"Max"},{"d":"person","cx":790,"cy":760,"sc":1.1,"skin":"dark","shirt":"vert","mood":"happy","mot":"Léa"},{"d":"bigtext","t":"?","cx":540,"cy":1000,"sz":220,"c":"bleu","son":"bulle","mot":"Léa"}]},
+{"texte":"Dis-le en commentaire. Abonne-toi.","dessins":[{"d":"bubble","cx":540,"cy":1300,"w":640,"h":170,"lines":["Max ou Léa ?"],"sz":64,"c":"noir","mot":0},{"d":"bigtext","t":"ABONNE-TOI","cx":540,"cy":1520,"sz":90,"c":"vert","mot":"Abonne"}]}
+]}
