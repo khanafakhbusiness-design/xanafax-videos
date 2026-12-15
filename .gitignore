@@ -1,3 +1,4 @@
 moteur/fonts/
 travail/
 *.wav
+__pycache__/
