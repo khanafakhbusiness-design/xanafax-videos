@@ -18,3 +18,4 @@
 | 2026-12-10 | Revenu actif vs revenu passif : 200 000 F de coiffure, 50 000 F/mois de loyer → 600 000 F/an ≈ 6 000 000 F en 10 ans | Pape (coiffeur, Rufisque), Mame (40 ans, marchande) | videos/2026-12-10-revenu-actif-vs-passif-chambre-louee-50000f.mp4 |
 | 2026-12-12 | Diversifier : 900 000 F dans un seul projet = 0 ; en 3 parts de 300 000 (1 échec, 2 à +10 %) = 660 000 F | Ibou (36 ans, mécanicien, Ziguinchor), Rama (33 ans, infirmière) | videos/2026-12-12-ne-mets-pas-tous-tes-oeufs-dans-le-meme-panier.mp4 |
 | 2026-12-15 | LE CRÉDIT (ça arrange quelqu'un) : 1 000 € à crédit 12 mois à 20 %/an ≈ 93 €/mois ≈ 1 112 € ; Léa épargne 85 €/mois | Max, Léa | videos/2026-12-15-le-credit.mp4 |
+| 2026-12-16 | LA BANQUE (prête l'argent qui n'existait pas) : les banques créent de la monnaie en accordant des prêts (Banque d'Angleterre, 2014) ; prêt de 10 000 € ; coût total | Max, Léa | videos/2026-12-16-la-banque.mp4 |
