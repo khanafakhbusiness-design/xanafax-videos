@@ -1,0 +1,427 @@
+{
+"titre": "LE PRIX EN ,99",
+"parenthese": "(ton cerveau tombe dans le piège)",
+"miniature": {
+"scene": "prix",
+"accroche": "−1 CENTIME",
+"halo": [
+215,
+30,
+35
+]
+},
+"phrases": [
+{
+"texte": "Le prix en virgule 99.",
+"dessins": [
+{
+"d": "bigtext",
+"t": "9,99 €",
+"cx": 540,
+"cy": 900,
+"sz": 220,
+"c": "rouge",
+"mot": "prix"
+}
+]
+},
+{
+"texte": "Ton cerveau tombe dans le piège.",
+"dessins": [
+{
+"d": "smile",
+"cx": 540,
+"cy": 1250,
+"sc": 1.0,
+"mot": "cerveau"
+},
+{
+"d": "bigtext",
+"t": "!",
+"cx": 820,
+"cy": 1200,
+"sz": 200,
+"c": "rouge",
+"son": "tambour",
+"mot": "piège"
+}
+]
+},
+{
+"texte": "Max voit 9,99 euros.",
+"nouvelle_page": true,
+"dessins": [
+{
+"d": "person",
+"cx": 280,
+"cy": 780,
+"sc": 1.1,
+"skin": "light",
+"shirt": "rouge",
+"mood": "happy",
+"mot": "Max"
+},
+{
+"d": "bigtext",
+"t": "9,99 €",
+"cx": 770,
+"cy": 720,
+"sz": 130,
+"c": "rouge",
+"mot": "9,99"
+}
+]
+},
+{
+"texte": "Il pense : moins de dix euros.",
+"dessins": [
+{
+"d": "bubble",
+"cx": 540,
+"cy": 1250,
+"w": 640,
+"h": 160,
+"lines": [
+"Moins de 10 € !"
+],
+"sz": 58,
+"c": "noir",
+"son": "bulle",
+"mot": "moins"
+},
+{
+"d": "underline",
+"x0": 300,
+"x1": 780,
+"y": 1380,
+"c": "rouge",
+"mot": "dix"
+}
+]
+},
+{
+"texte": "Léa voit 9,99 et lit : dix euros.",
+"nouvelle_page": true,
+"dessins": [
+{
+"d": "person",
+"cx": 280,
+"cy": 780,
+"sc": 1.1,
+"skin": "dark",
+"shirt": "vert",
+"mood": "happy",
+"mot": "Léa"
+},
+{
+"d": "bigtext",
+"t": "9,99 €",
+"cx": 770,
+"cy": 640,
+"sz": 110,
+"c": "rouge",
+"mot": "voit"
+},
+{
+"d": "arrow",
+"x0": 770,
+"y0": 720,
+"x1": 770,
+"y1": 860,
+"c": "vert",
+"mot": "lit"
+},
+{
+"d": "bigtext",
+"t": "10 €",
+"cx": 770,
+"cy": 980,
+"sz": 150,
+"c": "vert",
+"mot": "dix"
+}
+]
+},
+{
+"texte": "La vraie différence ? Un centime.",
+"dessins": [
+{
+"d": "coin",
+"cx": 340,
+"cy": 1300,
+"sc": 0.9,
+"txt": "1c",
+"mot": "centime"
+},
+{
+"d": "bigtext",
+"t": "0,01 €",
+"cx": 740,
+"cy": 1300,
+"sz": 120,
+"c": "bleu",
+"son": "caisse",
+"mot": "différence"
+}
+]
+},
+{
+"texte": "Des études montrent que notre cerveau lit d'abord le premier chiffre.",
+"nouvelle_page": true,
+"dessins": [
+{
+"d": "bigtext",
+"t": "Études",
+"cx": 540,
+"cy": 560,
+"sz": 90,
+"c": "bleu",
+"mot": "études"
+},
+{
+"d": "bigtext",
+"t": "9",
+"cx": 540,
+"cy": 900,
+"sz": 380,
+"c": "rouge",
+"mot": "premier"
+},
+{
+"d": "underline",
+"x0": 380,
+"x1": 700,
+"y": 1120,
+"mot": "chiffre"
+},
+{
+"d": "smile",
+"cx": 540,
+"cy": 1370,
+"sc": 0.8,
+"mot": "cerveau"
+}
+]
+},
+{
+"texte": "Le 9 paraît petit. Mais il arrondit vers le haut.",
+"dessins": [
+{
+"d": "arrow",
+"x0": 300,
+"y0": 1330,
+"x1": 780,
+"y1": 1330,
+"c": "rouge",
+"mot": "arrondit"
+},
+{
+"d": "bigtext",
+"t": "9,99 → 10",
+"cx": 540,
+"cy": 1480,
+"sz": 90,
+"c": "noir",
+"mot": "haut"
+},
+{
+"d": "bigtext",
+"t": "petit ?",
+"cx": 540,
+"cy": 1200,
+"sz": 80,
+"c": "bleu",
+"mot": "petit"
+}
+]
+},
+{
+"texte": "Exemple : trois articles à 9,99 euros.",
+"nouvelle_page": true,
+"dessins": [
+{
+"d": "coin",
+"cx": 250,
+"cy": 700,
+"sc": 0.9,
+"txt": "9,99",
+"mot": "trois"
+},
+{
+"d": "coin",
+"cx": 540,
+"cy": 700,
+"sc": 0.9,
+"txt": "9,99",
+"mot": "articles"
+},
+{
+"d": "coin",
+"cx": 830,
+"cy": 700,
+"sc": 0.9,
+"txt": "9,99",
+"mot": "9,99"
+}
+]
+},
+{
+"texte": "Max prend les trois. Il paie 29,97 euros. Environ 30 euros.",
+"dessins": [
+{
+"d": "bigtext",
+"t": "= 29,97 €",
+"cx": 540,
+"cy": 1050,
+"sz": 130,
+"c": "rouge",
+"son": "caisse",
+"mot": "paie"
+},
+{
+"d": "bigtext",
+"t": "environ 30 €",
+"cx": 540,
+"cy": 1230,
+"sz": 90,
+"c": "noir",
+"mot": "environ"
+},
+{
+"d": "bigtext",
+"t": "x 3",
+"cx": 540,
+"cy": 880,
+"sz": 120,
+"c": "rouge",
+"mot": "trois"
+}
+]
+},
+{
+"texte": "La règle : dans ta tête, arrondis toujours au prix du dessus.",
+"nouvelle_page": true,
+"dessins": [
+{
+"d": "bigtext",
+"t": "LA RÈGLE",
+"cx": 540,
+"cy": 520,
+"sz": 96,
+"c": "noir",
+"mot": "règle"
+},
+{
+"d": "bigtext",
+"t": "9,99 = 10",
+"cx": 540,
+"cy": 860,
+"sz": 150,
+"c": "vert",
+"mot": "arrondis"
+},
+{
+"d": "check",
+"cx": 540,
+"cy": 1150,
+"sc": 1.3,
+"mot": "dessus"
+},
+{
+"d": "underline",
+"x0": 300,
+"x1": 780,
+"y": 1000,
+"c": "vert",
+"mot": "toujours"
+}
+]
+},
+{
+"texte": "Exemple pédagogique, pas un conseil personnalisé.",
+"dessins": [
+{
+"d": "bigtext",
+"t": "Exemple pédagogique",
+"cx": 540,
+"cy": 1350,
+"sz": 56,
+"c": "bleu",
+"mot": 0
+},
+{
+"d": "bigtext",
+"t": "pas un conseil personnalisé",
+"cx": 540,
+"cy": 1430,
+"sz": 44,
+"c": "bleu",
+"mot": "pas"
+}
+]
+},
+{
+"texte": "Et toi, tu es Max ou Léa ?",
+"nouvelle_page": true,
+"dessins": [
+{
+"d": "person",
+"cx": 280,
+"cy": 760,
+"sc": 1.1,
+"skin": "light",
+"shirt": "rouge",
+"mood": "happy",
+"mot": "Max"
+},
+{
+"d": "person",
+"cx": 790,
+"cy": 760,
+"sc": 1.1,
+"skin": "dark",
+"shirt": "vert",
+"mood": "happy",
+"mot": "Léa"
+},
+{
+"d": "bigtext",
+"t": "?",
+"cx": 540,
+"cy": 1000,
+"sz": 220,
+"c": "bleu",
+"son": "bulle",
+"mot": "Léa"
+}
+]
+},
+{
+"texte": "Dis-le en commentaire. Abonne-toi.",
+"dessins": [
+{
+"d": "bubble",
+"cx": 540,
+"cy": 1300,
+"w": 640,
+"h": 170,
+"lines": [
+"Max ou Léa ?"
+],
+"sz": 64,
+"c": "noir",
+"mot": 0
+},
+{
+"d": "bigtext",
+"t": "ABONNE-TOI",
+"cx": 540,
+"cy": 1520,
+"sz": 90,
+"c": "vert",
+"mot": "Abonne"
+}
+]
+}
+]
+}

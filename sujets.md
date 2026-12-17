@@ -19,3 +19,4 @@
 | 2026-12-12 | Diversifier : 900 000 F dans un seul projet = 0 ; en 3 parts de 300 000 (1 échec, 2 à +10 %) = 660 000 F | Ibou (36 ans, mécanicien, Ziguinchor), Rama (33 ans, infirmière) | videos/2026-12-12-ne-mets-pas-tous-tes-oeufs-dans-le-meme-panier.mp4 |
 | 2026-12-15 | LE CRÉDIT (ça arrange quelqu'un) : 1 000 € à crédit 12 mois à 20 %/an ≈ 93 €/mois ≈ 1 112 € ; Léa épargne 85 €/mois | Max, Léa | videos/2026-12-15-le-credit.mp4 |
 | 2026-12-16 | LA BANQUE (prête l'argent qui n'existait pas) : les banques créent de la monnaie en accordant des prêts (Banque d'Angleterre, 2014) ; prêt de 10 000 € ; coût total | Max, Léa | videos/2026-12-16-la-banque.mp4 |
+| 2026-12-17 | LE PRIX EN ,99 (ton cerveau tombe dans le piège) : 9,99 € vs 10 € (1 centime) ; 3 articles à 9,99 € = 29,97 € ≈ 30 € ; effet du chiffre de gauche | Max, Léa | videos/2026-12-17-le-prix-en-99.mp4 |
