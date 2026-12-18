@@ -20,3 +20,4 @@
 | 2026-12-15 | LE CRÉDIT (ça arrange quelqu'un) : 1 000 € à crédit 12 mois à 20 %/an ≈ 93 €/mois ≈ 1 112 € ; Léa épargne 85 €/mois | Max, Léa | videos/2026-12-15-le-credit.mp4 |
 | 2026-12-16 | LA BANQUE (prête l'argent qui n'existait pas) : les banques créent de la monnaie en accordant des prêts (Banque d'Angleterre, 2014) ; prêt de 10 000 € ; coût total | Max, Léa | videos/2026-12-16-la-banque.mp4 |
 | 2026-12-17 | LE PRIX EN ,99 (ton cerveau tombe dans le piège) : 9,99 € vs 10 € (1 centime) ; 3 articles à 9,99 € = 29,97 € ≈ 30 € ; effet du chiffre de gauche | Max, Léa | videos/2026-12-17-le-prix-en-99.mp4 |
+| 2026-12-18 | LA CARTE BANCAIRE (tu dépenses plus sans le sentir) : expérience MIT 2001 (paiement plus élevé par carte) ; 7 €/jour × 365 ≈ 2 500 €/an ; Léa budget en espèces | Max, Léa | videos/2026-12-18-la-carte-bancaire.mp4 |

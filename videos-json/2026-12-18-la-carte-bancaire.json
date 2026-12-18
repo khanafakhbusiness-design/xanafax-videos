@@ -1,0 +1,439 @@
+{
+ "titre": "LA CARTE BANCAIRE",
+ "parenthese": "(tu dépenses plus sans le sentir)",
+ "miniature": {
+  "scene": "carte",
+  "accroche": "−2 500 € / AN",
+  "halo": [
+   30,
+   70,
+   200
+  ]
+ },
+ "phrases": [
+  {
+   "texte": "Ta carte bancaire est conçue pour que tu dépenses plus.",
+   "dessins": [
+    {
+     "d": "card",
+     "cx": 540,
+     "cy": 800,
+     "sc": 1.7,
+     "txt": "CARTE",
+     "mot": "carte"
+    },
+    {
+     "d": "bigtext",
+     "t": "+ de dépenses",
+     "cx": 540,
+     "cy": 1180,
+     "sz": 100,
+     "c": "rouge",
+     "mot": "dépenses",
+     "son": "tambour"
+    }
+   ]
+  },
+  {
+   "texte": "Sans que tu le sentes.",
+   "dessins": [
+    {
+     "d": "cross",
+     "cx": 540,
+     "cy": 1450,
+     "sc": 1.2,
+     "mot": "sentes"
+    }
+   ]
+  },
+  {
+   "texte": "Des chercheurs du MIT ont fait une expérience en 2001.",
+   "nouvelle_page": true,
+   "dessins": [
+    {
+     "d": "bigtext",
+     "t": "MIT · 2001",
+     "cx": 540,
+     "cy": 640,
+     "sz": 120,
+     "c": "bleu",
+     "mot": "MIT"
+    },
+    {
+     "d": "laptop",
+     "cx": 540,
+     "cy": 900,
+     "sc": 0.9,
+     "mot": "chercheurs"
+    },
+    {
+     "d": "smile",
+     "cx": 540,
+     "cy": 1350,
+     "sc": 0.9,
+     "mot": "expérience"
+    }
+   ]
+  },
+  {
+   "texte": "Les gens acceptaient de payer plus cher par carte qu'en espèces. Parfois presque le double.",
+   "dessins": [
+    {
+     "d": "card",
+     "cx": 300,
+     "cy": 1250,
+     "sc": 0.9,
+     "txt": "CARTE",
+     "mot": "carte"
+    },
+    {
+     "d": "coin",
+     "cx": 780,
+     "cy": 1250,
+     "sc": 1.0,
+     "txt": "€",
+     "mot": "espèces"
+    },
+    {
+     "d": "bigtext",
+     "t": "x 2 ?",
+     "cx": 540,
+     "cy": 1500,
+     "sz": 110,
+     "c": "rouge",
+     "mot": "double",
+     "son": "caisse"
+    }
+   ]
+  },
+  {
+   "texte": "Max paie avec sa carte.",
+   "nouvelle_page": true,
+   "dessins": [
+    {
+     "d": "person",
+     "cx": 280,
+     "cy": 780,
+     "sc": 1.1,
+     "skin": "light",
+     "shirt": "rouge",
+     "mood": "happy",
+     "mot": "Max"
+    },
+    {
+     "d": "card",
+     "cx": 770,
+     "cy": 780,
+     "sc": 1.0,
+     "txt": "PAYÉ",
+     "mot": "carte"
+    }
+   ]
+  },
+  {
+   "texte": "Un café, un snack, une appli. Sept euros par jour, sans y penser.",
+   "dessins": [
+    {
+     "d": "coin",
+     "cx": 250,
+     "cy": 1220,
+     "sc": 0.8,
+     "txt": "7",
+     "mot": "café"
+    },
+    {
+     "d": "coin",
+     "cx": 540,
+     "cy": 1220,
+     "sc": 0.8,
+     "txt": "7",
+     "mot": "snack"
+    },
+    {
+     "d": "coin",
+     "cx": 830,
+     "cy": 1220,
+     "sc": 0.8,
+     "txt": "7",
+     "mot": "appli"
+    },
+    {
+     "d": "bigtext",
+     "t": "7 € / jour",
+     "cx": 540,
+     "cy": 1470,
+     "sz": 100,
+     "c": "rouge",
+     "mot": "sept"
+    }
+   ]
+  },
+  {
+   "texte": "Sept euros par jour, c'est environ 2 500 euros par an.",
+   "nouvelle_page": true,
+   "dessins": [
+    {
+     "d": "bigtext",
+     "t": "7 × 365",
+     "cx": 540,
+     "cy": 600,
+     "sz": 130,
+     "c": "noir",
+     "mot": "Sept"
+    },
+    {
+     "d": "bigtext",
+     "t": "≈ 2 500 €",
+     "cx": 540,
+     "cy": 900,
+     "sz": 160,
+     "c": "rouge",
+     "mot": "environ",
+     "son": "caisse"
+    },
+    {
+     "d": "underline",
+     "x0": 240,
+     "x1": 840,
+     "y": 1030,
+     "c": "rouge",
+     "mot": "an"
+    }
+   ]
+  },
+  {
+   "texte": "Max ne voit rien partir. Son compte se vide en silence.",
+   "dessins": [
+    {
+     "d": "bubble",
+     "cx": 540,
+     "cy": 1300,
+     "w": 700,
+     "h": 170,
+     "lines": [
+      "Où est passé l'argent ?"
+     ],
+     "sz": 56,
+     "mot": "rien",
+     "son": "bulle"
+    },
+    {
+     "d": "cross",
+     "cx": 540,
+     "cy": 1130,
+     "sc": 0.7,
+     "mot": "silence"
+    }
+   ]
+  },
+  {
+   "texte": "Léa retire chaque semaine un budget en espèces.",
+   "nouvelle_page": true,
+   "dessins": [
+    {
+     "d": "person",
+     "cx": 280,
+     "cy": 780,
+     "sc": 1.1,
+     "skin": "dark",
+     "shirt": "vert",
+     "mood": "happy",
+     "mot": "Léa"
+    },
+    {
+     "d": "coin",
+     "cx": 770,
+     "cy": 780,
+     "sc": 1.1,
+     "txt": "€",
+     "mot": "espèces"
+    },
+    {
+     "d": "bigtext",
+     "t": "budget",
+     "cx": 540,
+     "cy": 1080,
+     "sz": 110,
+     "c": "bleu",
+     "mot": "budget"
+    }
+   ]
+  },
+  {
+   "texte": "Quand l'enveloppe est vide, elle s'arrête.",
+   "dessins": [
+    {
+     "d": "cross",
+     "cx": 540,
+     "cy": 1150,
+     "sc": 1.4,
+     "mot": "vide"
+    },
+    {
+     "d": "bigtext",
+     "t": "enveloppe vide",
+     "cx": 540,
+     "cy": 800,
+     "sz": 80,
+     "c": "bleu",
+     "mot": "enveloppe"
+    }
+   ],
+   "nouvelle_page": true
+  },
+  {
+   "texte": "Voir l'argent partir, ça fait mal. Et ça protège.",
+   "dessins": [
+    {
+     "d": "check",
+     "cx": 540,
+     "cy": 1000,
+     "sc": 1.5,
+     "mot": "protège"
+    },
+    {
+     "d": "bigtext",
+     "t": "ça se sent",
+     "cx": 540,
+     "cy": 650,
+     "sz": 110,
+     "c": "vert",
+     "mot": "mal"
+    },
+    {
+     "d": "arrow",
+     "x0": 300,
+     "y0": 1300,
+     "x1": 780,
+     "y1": 1300,
+     "c": "rouge",
+     "mot": "partir"
+    }
+   ],
+   "nouvelle_page": true
+  },
+  {
+   "texte": "La règle : paie par carte, mais note chaque semaine ce que tu as dépensé.",
+   "nouvelle_page": true,
+   "dessins": [
+    {
+     "d": "bigtext",
+     "t": "LA RÈGLE",
+     "cx": 540,
+     "cy": 520,
+     "sz": 96,
+     "c": "noir",
+     "mot": "règle"
+    },
+    {
+     "d": "calendar",
+     "cx": 540,
+     "cy": 900,
+     "sc": 1.2,
+     "txt": "7 j",
+     "mot": "semaine"
+    },
+    {
+     "d": "check",
+     "cx": 540,
+     "cy": 1220,
+     "sc": 1.2,
+     "mot": "dépensé"
+    },
+    {
+     "d": "underline",
+     "x0": 300,
+     "x1": 780,
+     "y": 1370,
+     "c": "vert",
+     "mot": "note"
+    }
+   ]
+  },
+  {
+   "texte": "Exemple pédagogique, pas un conseil personnalisé.",
+   "dessins": [
+    {
+     "d": "bigtext",
+     "t": "Exemple pédagogique",
+     "cx": 540,
+     "cy": 1380,
+     "sz": 56,
+     "c": "bleu",
+     "mot": 0
+    },
+    {
+     "d": "bigtext",
+     "t": "pas un conseil personnalisé",
+     "cx": 540,
+     "cy": 1460,
+     "sz": 44,
+     "c": "bleu",
+     "mot": "pas"
+    }
+   ]
+  },
+  {
+   "texte": "Et toi, tu es Max ou Léa ?",
+   "nouvelle_page": true,
+   "dessins": [
+    {
+     "d": "person",
+     "cx": 280,
+     "cy": 760,
+     "sc": 1.1,
+     "skin": "light",
+     "shirt": "rouge",
+     "mood": "happy",
+     "mot": "Max"
+    },
+    {
+     "d": "person",
+     "cx": 790,
+     "cy": 760,
+     "sc": 1.1,
+     "skin": "dark",
+     "shirt": "vert",
+     "mood": "happy",
+     "mot": "Léa"
+    },
+    {
+     "d": "bigtext",
+     "t": "?",
+     "cx": 540,
+     "cy": 1000,
+     "sz": 220,
+     "c": "bleu",
+     "mot": "Léa",
+     "son": "bulle"
+    }
+   ]
+  },
+  {
+   "texte": "Dis-le en commentaire. Abonne-toi.",
+   "dessins": [
+    {
+     "d": "bubble",
+     "cx": 540,
+     "cy": 1300,
+     "w": 640,
+     "h": 170,
+     "lines": [
+      "Max ou Léa ?"
+     ],
+     "sz": 64,
+     "mot": 0
+    },
+    {
+     "d": "bigtext",
+     "t": "ABONNE-TOI",
+     "cx": 540,
+     "cy": 1520,
+     "sz": 90,
+     "c": "vert",
+     "mot": "Abonne"
+    }
+   ]
+  }
+ ]
+}

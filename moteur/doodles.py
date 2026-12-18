@@ -105,6 +105,13 @@ def piggy(cx,cy,sc=1):
     d.stroke([(cx-35*s,cy-122*s),(cx+25*s,cy-122*s)],BLACK,10*s)
     d.shape(ell(cx-5*s,cy-195*s,38*s,38*s),WHITE,GREEN,7*s);d.text("€",cx-5*s,cy-195*s,40*s,GREEN)
     return d
+def card(cx,cy,sc=1,txt=None,col=BLUE):
+    d=D();s=sc
+    d.shape(rrect(cx-170*s,cy-105*s,cx+170*s,cy+105*s,22*s),col,BLACK,7*s)
+    d.shape(rrect(cx-120*s,cy-60*s,cx-60*s,cy-10*s,8*s),WHITE,BLACK,4*s)
+    d.stroke([(cx-130*s,cy+50*s),(cx+130*s,cy+50*s)],WHITE,10*s)
+    if txt:d.text(txt,cx+60*s,cy-30*s,40*s,WHITE)
+    return d
 def laptop(cx,cy,sc=1):
     d=D();s=sc
     d.shape(rrect(cx-170*s,cy-130*s,cx+170*s,cy+70*s,14*s),WHITE,BLACK,8*s)
@@ -123,7 +130,7 @@ def bubble(cx,cy,w,h,lines,sz=46,c=BLACK,tail='down'):
     return d
 def underline(x0,x1,y,c=RED):return D().stroke([(x0,y),((x0+x1)/2,y+8),(x1,y-2)],c,10)
 REG={'person':person,'phone':phone,'bank':bank,'smile':smile,'bigtext':bigtext,'cross':cross,'check':check,'arrow':arrow,
- 'calendar':calendar,'coin':coin,'piggy':piggy,'laptop':laptop,'bubble':bubble,'underline':underline}
+ 'calendar':calendar,'coin':coin,'piggy':piggy,'laptop':laptop,'card':card,'bubble':bubble,'underline':underline}
 COL={'noir':BLACK,'rouge':RED,'vert':GREEN,'bleu':BLUE,'blanc':WHITE}
 def build(spec):
     a=dict(spec);name=a.pop('d')
