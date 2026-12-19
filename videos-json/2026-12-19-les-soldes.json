@@ -1,0 +1,555 @@
+{
+ "titre": "LES SOLDES",
+ "parenthese": "(conçues pour toi)",
+ "miniature": {
+  "scene": "soldes",
+  "accroche": "−50 % = −20 %",
+  "halo": [
+   200,
+   30,
+   40
+  ]
+ },
+ "phrases": [
+  {
+   "texte": "Les soldes ne sont pas faites pour te faire économiser.",
+   "dessins": [
+    {
+     "d": "bigtext",
+     "t": "SOLDES",
+     "cx": 540,
+     "cy": 700,
+     "sz": 170,
+     "c": "rouge",
+     "mot": "soldes"
+    },
+    {
+     "d": "cross",
+     "cx": 540,
+     "cy": 1050,
+     "sc": 1.3,
+     "mot": "économiser"
+    }
+   ]
+  },
+  {
+   "texte": "Elles sont faites pour te faire acheter.",
+   "dessins": [
+    {
+     "d": "arrow",
+     "x0": 540,
+     "y0": 1170,
+     "x1": 540,
+     "y1": 1260,
+     "c": "rouge",
+     "mot": "Elles"
+    },
+    {
+     "d": "bigtext",
+     "t": "ACHETER",
+     "cx": 540,
+     "cy": 1350,
+     "sz": 130,
+     "c": "noir",
+     "mot": "acheter",
+     "son": "tambour"
+    }
+   ]
+  },
+  {
+   "texte": "Un manteau affiché deux cents euros. Barré, et remplacé par cent euros. Moins cinquante pour cent !",
+   "nouvelle_page": true,
+   "dessins": [
+    {
+     "d": "bigtext",
+     "t": "MANTEAU",
+     "cx": 540,
+     "cy": 490,
+     "sz": 56,
+     "c": "noir",
+     "mot": "manteau"
+    },
+    {
+     "d": "bigtext",
+     "t": "200 €",
+     "cx": 540,
+     "cy": 620,
+     "sz": 130,
+     "c": "noir",
+     "mot": "deux"
+    },
+    {
+     "d": "cross",
+     "cx": 540,
+     "cy": 620,
+     "sc": 1.2,
+     "mot": "Barré"
+    },
+    {
+     "d": "bigtext",
+     "t": "100 €",
+     "cx": 540,
+     "cy": 880,
+     "sz": 140,
+     "c": "rouge",
+     "mot": "remplacé"
+    },
+    {
+     "d": "bigtext",
+     "t": "−50 %",
+     "cx": 540,
+     "cy": 1160,
+     "sz": 170,
+     "c": "rouge",
+     "mot": "cinquante",
+     "son": "caisse"
+    }
+   ]
+  },
+  {
+   "texte": "Ton cerveau croit gagner cent euros.",
+   "dessins": [
+    {
+     "d": "bubble",
+     "cx": 540,
+     "cy": 1380,
+     "w": 700,
+     "h": 170,
+     "lines": [
+      "Je gagne 100 € !"
+     ],
+     "sz": 62,
+     "mot": "croit",
+     "son": "bulle"
+    },
+    {
+     "d": "coin",
+     "cx": 850,
+     "cy": 880,
+     "sc": 0.7,
+     "txt": "100",
+     "mot": "cent"
+    }
+   ]
+  },
+  {
+   "texte": "C'est l'effet d'ancrage.",
+   "nouvelle_page": true,
+   "dessins": [
+    {
+     "d": "bigtext",
+     "t": "ANCRAGE",
+     "cx": 540,
+     "cy": 640,
+     "sz": 140,
+     "c": "bleu",
+     "mot": "ancrage"
+    }
+   ]
+  },
+  {
+   "texte": "Le premier prix que tu vois devient ta référence.",
+   "dessins": [
+    {
+     "d": "bigtext",
+     "t": "200 €",
+     "cx": 540,
+     "cy": 880,
+     "sz": 130,
+     "c": "noir",
+     "mot": "premier"
+    },
+    {
+     "d": "arrow",
+     "x0": 540,
+     "y0": 990,
+     "x1": 540,
+     "y1": 1200,
+     "c": "rouge",
+     "mot": "devient"
+    },
+    {
+     "d": "bigtext",
+     "t": "RÉFÉRENCE",
+     "cx": 540,
+     "cy": 1330,
+     "sz": 100,
+     "c": "bleu",
+     "mot": "référence"
+    }
+   ]
+  },
+  {
+   "texte": "Max voit moins cinquante pour cent, et il achète sans réfléchir.",
+   "nouvelle_page": true,
+   "dessins": [
+    {
+     "d": "person",
+     "cx": 280,
+     "cy": 640,
+     "sc": 0.8,
+     "skin": "light",
+     "shirt": "rouge",
+     "mood": "happy",
+     "mot": "Max"
+    },
+    {
+     "d": "bigtext",
+     "t": "−50 %",
+     "cx": 770,
+     "cy": 640,
+     "sz": 120,
+     "c": "rouge",
+     "mot": "cinquante"
+    },
+    {
+     "d": "coin",
+     "cx": 540,
+     "cy": 900,
+     "sc": 0.9,
+     "txt": "€",
+     "mot": "achète"
+    }
+   ]
+  },
+  {
+   "texte": "Il croit avoir économisé cent euros. En vrai, il en a dépensé cent.",
+   "dessins": [
+    {
+     "d": "bubble",
+     "cx": 540,
+     "cy": 1200,
+     "w": 720,
+     "h": 170,
+     "lines": [
+      "J'ai économisé 100 € !"
+     ],
+     "sz": 54,
+     "mot": "économisé",
+     "son": "bulle"
+    },
+    {
+     "d": "bigtext",
+     "t": "−100 €",
+     "cx": 540,
+     "cy": 1430,
+     "sz": 130,
+     "c": "rouge",
+     "mot": "dépensé",
+     "son": "caisse"
+    },
+    {
+     "d": "underline",
+     "x0": 200,
+     "x1": 880,
+     "y": 1300,
+     "c": "rouge",
+     "mot": "vrai"
+    }
+   ]
+  },
+  {
+   "texte": "Léa fait autrement.",
+   "nouvelle_page": true,
+   "dessins": [
+    {
+     "d": "person",
+     "cx": 280,
+     "cy": 620,
+     "sc": 0.8,
+     "skin": "dark",
+     "shirt": "vert",
+     "mood": "happy",
+     "mot": "Léa"
+    },
+    {
+     "d": "check",
+     "cx": 770,
+     "cy": 650,
+     "sc": 1.3,
+     "mot": "autrement"
+    }
+   ]
+  },
+  {
+   "texte": "Elle se demande : j'en avais besoin avant la promo ?",
+   "dessins": [
+    {
+     "d": "bubble",
+     "cx": 540,
+     "cy": 1130,
+     "w": 720,
+     "h": 190,
+     "lines": [
+      "J'en avais besoin",
+      "avant la promo ?"
+     ],
+     "sz": 52,
+     "mot": "demande"
+    },
+    {
+     "d": "smile",
+     "cx": 540,
+     "cy": 700,
+     "sc": 0.8,
+     "mot": "besoin"
+    }
+   ]
+  },
+  {
+   "texte": "Puis elle cherche le prix habituel : cent vingt-cinq euros, pas deux cents.",
+   "dessins": [
+    {
+     "d": "laptop",
+     "cx": 250,
+     "cy": 1420,
+     "sc": 0.6,
+     "mot": "cherche"
+    },
+    {
+     "d": "bigtext",
+     "t": "125 €",
+     "cx": 640,
+     "cy": 1420,
+     "sz": 120,
+     "c": "bleu",
+     "mot": "habituel"
+    },
+    {
+     "d": "bigtext",
+     "t": "≠ 200 €",
+     "cx": 540,
+     "cy": 1300,
+     "sz": 64,
+     "c": "rouge",
+     "mot": "pas"
+    }
+   ]
+  },
+  {
+   "texte": "La vraie réduction : cent sur cent vingt-cinq. Vingt pour cent, pas cinquante.",
+   "nouvelle_page": true,
+   "dessins": [
+    {
+     "d": "bigtext",
+     "t": "LA VRAIE RÉDUCTION",
+     "cx": 540,
+     "cy": 500,
+     "sz": 56,
+     "c": "noir",
+     "mot": "vraie"
+    },
+    {
+     "d": "bigtext",
+     "t": "100 / 125",
+     "cx": 540,
+     "cy": 620,
+     "sz": 130,
+     "c": "noir",
+     "mot": "cent"
+    },
+    {
+     "d": "bigtext",
+     "t": "−20 %",
+     "cx": 540,
+     "cy": 900,
+     "sz": 190,
+     "c": "rouge",
+     "mot": "Vingt",
+     "son": "caisse"
+    },
+    {
+     "d": "underline",
+     "x0": 240,
+     "x1": 840,
+     "y": 1040,
+     "c": "rouge",
+     "mot": "pas"
+    },
+    {
+     "d": "bigtext",
+     "t": "pas −50 %",
+     "cx": 540,
+     "cy": 1220,
+     "sz": 100,
+     "c": "noir",
+     "mot": "cinquante"
+    }
+   ]
+  },
+  {
+   "texte": "En Europe, une réduction doit se comparer au prix le plus bas des trente derniers jours. Cherche-le.",
+   "nouvelle_page": true,
+   "dessins": [
+    {
+     "d": "bigtext",
+     "t": "EUROPE",
+     "cx": 540,
+     "cy": 500,
+     "sz": 90,
+     "c": "bleu",
+     "mot": "Europe"
+    },
+    {
+     "d": "calendar",
+     "cx": 540,
+     "cy": 720,
+     "sc": 1.2,
+     "txt": "30 j",
+     "mot": "trente"
+    },
+    {
+     "d": "bigtext",
+     "t": "Cherche le vrai prix",
+     "cx": 540,
+     "cy": 1150,
+     "sz": 80,
+     "c": "bleu",
+     "mot": "Cherche"
+    }
+   ]
+  },
+  {
+   "texte": "La règle : décide avant les soldes ce que tu achètes. Une liste, pas une promo.",
+   "nouvelle_page": true,
+   "dessins": [
+    {
+     "d": "bigtext",
+     "t": "LA RÈGLE",
+     "cx": 540,
+     "cy": 620,
+     "sz": 150,
+     "c": "vert",
+     "mot": "règle"
+    },
+    {
+     "d": "bigtext",
+     "t": "avant les soldes",
+     "cx": 540,
+     "cy": 850,
+     "sz": 90,
+     "c": "bleu",
+     "mot": "avant"
+    },
+    {
+     "d": "bigtext",
+     "t": "= une liste",
+     "cx": 540,
+     "cy": 1000,
+     "sz": 100,
+     "c": "bleu",
+     "mot": "liste"
+    },
+    {
+     "d": "cross",
+     "cx": 540,
+     "cy": 1300,
+     "sc": 1.2,
+     "mot": "promo"
+    }
+   ]
+  },
+  {
+   "texte": "Exemple pédagogique, pas un conseil personnalisé.",
+   "dessins": [
+    {
+     "d": "bigtext",
+     "t": "Exemple pédagogique",
+     "cx": 540,
+     "cy": 1380,
+     "sz": 56,
+     "c": "bleu",
+     "mot": 0
+    },
+    {
+     "d": "bigtext",
+     "t": "pas un conseil personnalisé",
+     "cx": 540,
+     "cy": 1460,
+     "sz": 44,
+     "c": "bleu",
+     "mot": "pas"
+    },
+    {
+     "d": "check",
+     "cx": 540,
+     "cy": 1190,
+     "sc": 0.9,
+     "mot": "conseil"
+    }
+   ],
+   "nouvelle_page": true
+  },
+  {
+   "texte": "Et toi, tu es Max ou Léa ?",
+   "nouvelle_page": true,
+   "dessins": [
+    {
+     "d": "bigtext",
+     "t": "TOI",
+     "cx": 540,
+     "cy": 480,
+     "sz": 80,
+     "c": "bleu",
+     "mot": "toi"
+    },
+    {
+     "d": "person",
+     "cx": 280,
+     "cy": 660,
+     "sc": 0.85,
+     "skin": "light",
+     "shirt": "rouge",
+     "mood": "happy",
+     "mot": "Max"
+    },
+    {
+     "d": "person",
+     "cx": 790,
+     "cy": 660,
+     "sc": 0.85,
+     "skin": "dark",
+     "shirt": "vert",
+     "mood": "happy",
+     "mot": "Léa"
+    },
+    {
+     "d": "bigtext",
+     "t": "?",
+     "cx": 540,
+     "cy": 880,
+     "sz": 220,
+     "c": "bleu",
+     "mot": "Léa",
+     "son": "bulle"
+    }
+   ]
+  },
+  {
+   "texte": "Dis-le en commentaire. Abonne-toi.",
+   "dessins": [
+    {
+     "d": "bubble",
+     "cx": 540,
+     "cy": 1300,
+     "w": 640,
+     "h": 170,
+     "lines": [
+      "Max ou Léa ?"
+     ],
+     "sz": 64,
+     "mot": 0
+    },
+    {
+     "d": "bigtext",
+     "t": "ABONNE-TOI",
+     "cx": 540,
+     "cy": 1520,
+     "sz": 90,
+     "c": "vert",
+     "mot": "Abonne"
+    }
+   ]
+  }
+ ]
+}

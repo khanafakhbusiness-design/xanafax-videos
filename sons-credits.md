@@ -130,3 +130,6 @@
 
 ## Vidéo 2026-12-15
 Sons (feutre, page, caisse, tambour, bulle) synthétisés par code (moteur/fable.py) : aucun son externe, aucun crédit requis.
+
+## Vidéo 2026-12-19
+Sons synthétisés par code (moteur/fable.py) : aucun son externe, aucun crédit requis.

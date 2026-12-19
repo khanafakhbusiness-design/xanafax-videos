@@ -21,3 +21,4 @@
 | 2026-12-16 | LA BANQUE (prête l'argent qui n'existait pas) : les banques créent de la monnaie en accordant des prêts (Banque d'Angleterre, 2014) ; prêt de 10 000 € ; coût total | Max, Léa | videos/2026-12-16-la-banque.mp4 |
 | 2026-12-17 | LE PRIX EN ,99 (ton cerveau tombe dans le piège) : 9,99 € vs 10 € (1 centime) ; 3 articles à 9,99 € = 29,97 € ≈ 30 € ; effet du chiffre de gauche | Max, Léa | videos/2026-12-17-le-prix-en-99.mp4 |
 | 2026-12-18 | LA CARTE BANCAIRE (tu dépenses plus sans le sentir) : expérience MIT 2001 (paiement plus élevé par carte) ; 7 €/jour × 365 ≈ 2 500 €/an ; Léa budget en espèces | Max, Léa | videos/2026-12-18-la-carte-bancaire.mp4 |
+| 2026-12-19 | LES SOLDES (conçues pour toi) : manteau 200 € barré → 100 € (−50 %) ; prix habituel 125 € → vraie réduction 20 % ; effet d'ancrage ; règle UE des 30 jours (prix le plus bas) ; Léa fait une liste | Max, Léa | videos/2026-12-19-les-soldes.mp4 |
